@@ -108,3 +108,9 @@ docs/images/    изображения для документации
 ## Лицензия
 
 Код распространяется по [AGPL-3.0-or-later](LICENSE). Зависимости, модель и материалы третьих сторон сохраняют собственные лицензии.
+
+## Related
+
+- [pact](https://github.com/Balanov/pact) — a tiny contract for agent-initiated payments: quote, consent, commit, receipt, chained by digests.
+- [attest](https://github.com/Balanov/attest) — offline verifier for PACT trails: one static Go binary, standard library only.
+
