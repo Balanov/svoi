@@ -13,6 +13,8 @@
 
 [Открыть сайт](https://svoi.balanov.pro/) · [Скачать для Windows](https://svoi.balanov.pro/downloads/Svoi-Setup-Windows-1.0.0-x64.exe) · [Исходный код на GitHub](https://github.com/Balanov/svoi) · [GitHub Release 1.0.0](https://github.com/Balanov/svoi/releases/tag/1.0.0)
 
+**Следите за проектом.** [Поставьте звезду](https://github.com/Balanov/svoi) · [Релизы](https://github.com/Balanov/svoi/releases) · [История изменений](RELEASE_NOTES.md) · [Сайт](https://svoi.balanov.pro/)
+
 ![Онбординг «Своего»](docs/images/onboarding.png)
 
 ## Что реализовано
@@ -52,7 +54,7 @@
 
 ## Установка
 
-1. Скачайте `Svoi-Setup-Windows-1.0.0-x64.exe`.
+1. Скачайте [Svoi-Setup-Windows-1.0.0-x64.exe](https://github.com/Balanov/svoi/releases/download/1.0.0/Svoi-Setup-Windows-1.0.0-x64.exe). Та же сборка доступна [на сайте](https://svoi.balanov.pro/downloads/Svoi-Setup-Windows-1.0.0-x64.exe).
 2. Запустите установщик и выберите каталог установки.
 3. Укажите сайты поиска, добавьте документы и проверьте распознанный профиль.
 
